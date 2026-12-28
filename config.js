@@ -20,14 +20,12 @@ window.BDAY_CONFIG = {
   candles: 5,
 
   /* ---------- 5. Photos (1 to 12, any shape) ------------------------------- */
-  photos: [
+photos: [
     { src: "assets/images/photo1.jpg", caption: "" },
     { src: "assets/images/photo2.jpg", caption: "" },
     { src: "assets/images/photo3.jpg", caption: "" },
     { src: "assets/images/photo4.jpg", caption: "" },
     { src: "assets/images/photo5.jpg", caption: "" },
-    // مزید فوٹو لگانے کے لیے نیچے والی لائن سے // ہٹا دیں:
-    // { src: "assets/images/photo3.jpg", caption: "" },
   ],
 
   /* ---------- 6. Music ----------------------------------------------------- */
